@@ -61,7 +61,7 @@ export default function Navbar() {
         <div className="relative flex items-center justify-between h-16 sm:h-20">
           
           {/* Brand Logo (Left) */}
-          <div className="flex-1 flex justify-start z-10">
+          <div className="flex-1 flex  justify-start z-10">
             <a
               href="#home"
               onClick={(e) => handleNavLinkClick(e, '#home')}
@@ -82,7 +82,7 @@ export default function Navbar() {
           </div>
 
           {/* Centered Desktop Nav Items */}
-          <nav className="hidden lg:flex items-center justify-center absolute left-1/2 -translate-x-1/2 p-1.5 rounded-2xl bg-[#131C2E]/80 backdrop-blur-md border border-white/[0.08] shadow-sm z-0">
+          <nav className="hidden lg:flex items-center justify-center absolute left-1/2 -translate-x-1/2 p-1.5 rounded-2xl bg-[#131C2E]/95 backdrop-blur-md border border-white/[0.08] shadow-sm z-20">
             <div className="flex items-center gap-1 xl:gap-1.5">
               {navLinks.map((link) => {
                 const isActive = activeSection === link.href.substring(1);
