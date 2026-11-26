@@ -111,7 +111,7 @@ export default function ProjectCard({ project }) {
                 className="flex-1 inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold text-white bg-indigo-600 hover:bg-indigo-500 active:scale-[0.98] transition-all duration-150 shadow-md shadow-indigo-900/30 border border-indigo-400/25 group/btn"
                 title={`Visit live demo for ${project.title}`}
               >
-                <span>Live Demo</span>
+                <span>Live</span>
                 <FiExternalLink className="w-4 h-4 text-indigo-200 transition-transform group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5" />
               </a>
             )}
