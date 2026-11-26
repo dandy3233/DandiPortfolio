@@ -123,16 +123,52 @@ export const projects = [
   //   badge: "Full-Stack App",
   //   statusText: "Campus System"
   // },
+  // {
+  //   id: "odoo-erp-solutions",
+  //   title: "Odoo ERP Development & Business Solutions",
+  //   category: "ERP / Business Software",
+  //   filterCategories: ["ERP", "Backend", "Business"],
+  //   domain: "odoo.erp/internal",
+  //   description: "Practical experience developing and customizing Odoo ERP solutions for business requirements and workflows. Focused on business process integration, reporting, and functional module customization.",
+  //   technologies: [
+  //     "Odoo ERP",
+  //     "Python",
+  //     "PostgreSQL",
+  //     "QWeb Reports",
+  //     "PDF Reports",
+  //     "XLSX Reports",
+  //     "Odoo Customization",
+  //     "Business Integration"
+  //   ],
+  //   features: [
+  //     "Odoo Sales module customization",
+  //     "Accounting workflow customization",
+  //     "HR & Employee records configuration",
+  //     "Attendance tracking automation",
+  //     "Custom QWeb reporting engine",
+  //     "Dynamic PDF & XLSX report generation",
+  //     "PostgreSQL database queries & models",
+  //     "Business process & data integration"
+  //   ],
+  //   liveDemoUrl: null,
+  //   githubUrl: null,
+  //   isOdooExperience: true,
+  //   badge: "ERP Solution",
+  //   statusText: "Odoo ERP Solution",
+  //   experienceNote: "Practical experience with Odoo ERP customization and business workflow development."
+  // }
+
   {
-    id: "odoo-erp-solutions",
-    title: "Odoo ERP Development & Business Solutions",
+    id: "odoo-erp-emu-general-importer",
+    title: "Full Odoo ERP System for Emu General Importer PLC",
     category: "ERP / Business Software",
     filterCategories: ["ERP", "Backend", "Business"],
     domain: "odoo.erp/internal",
-    description: "Practical experience developing and customizing Odoo ERP solutions for business requirements and workflows. Focused on business process integration, reporting, and functional module customization.",
+    description: "Developed and implemented a complete Odoo ERP system for Emu General Importer PLC to manage the company's business operations. Covered business process integration, reporting, and custom module development tailored to the company's workflows.",
     technologies: [
       "Odoo ERP",
       "Python",
+      "XML",
       "PostgreSQL",
       "QWeb Reports",
       "PDF Reports",
@@ -141,9 +177,11 @@ export const projects = [
       "Business Integration"
     ],
     features: [
-      "Odoo Sales module customization",
+      "Full ERP implementation for Emu General Importer PLC",
+      "Sales module customization",
+      "Inventory management",
       "Accounting workflow customization",
-      "HR & Employee records configuration",
+      "HR & employee records configuration",
       "Attendance tracking automation",
       "Custom QWeb reporting engine",
       "Dynamic PDF & XLSX report generation",
@@ -154,7 +192,7 @@ export const projects = [
     githubUrl: null,
     isOdooExperience: true,
     badge: "ERP Solution",
-    statusText: "Odoo ERP Solution",
-    experienceNote: "Practical experience with Odoo ERP customization and business workflow development."
+    statusText: "Delivered for Emu General Importer PLC",
+    experienceNote: "Built a full Odoo ERP system for Emu General Importer PLC, from custom modules to reporting and business workflows."
   }
 ];
